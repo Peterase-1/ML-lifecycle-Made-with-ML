@@ -7,7 +7,6 @@ workspaces/
 efs/
 
 # VSCode
-.vscode/
 .idea
 
 # Byte-compiled / optimized / DLL files
@@ -90,7 +89,6 @@ celerybeat-schedule
 celerybeat.pid
 
 # Environment
-.env
 .venv
 env/
 venv/
@@ -109,3 +107,5 @@ airflow/airflow.db
 
 # Clean up
 .trash/
+config.bat
+node_modules

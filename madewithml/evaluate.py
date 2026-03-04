@@ -16,6 +16,8 @@ from madewithml import predict, utils
 from madewithml.config import logger
 from madewithml.predict import TorchPredictor
 
+import utils.transport
+import utils.session
 # Initialize Typer CLI app
 app = typer.Typer()
 
